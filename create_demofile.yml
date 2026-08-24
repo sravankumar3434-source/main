@@ -1,0 +1,11 @@
+---
+- name: This playbook is to create a demo file
+  hosts: all
+  become: true
+
+  tasks:
+    - name: createing a demo file
+      file:
+        path: /home/ansadmin/demofile
+        state: touch
+

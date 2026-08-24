@@ -1,0 +1,9 @@
+---
+- name: copy a file from source to destination nodes
+  hosts: all
+  become: true
+  tasks:
+  - name: copy a file
+    copy:
+      src: /home/ansadmin/index.html
+      dest: /home/ansadmin/

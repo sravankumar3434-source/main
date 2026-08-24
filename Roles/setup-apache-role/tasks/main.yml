@@ -1,0 +1,12 @@
+---
+- name: install {{ rh_pkg }} package
+  yum:
+    name: "{{ rh_pkg }}"
+    state: installed
+
+- name: copy index.html
+  copy:
+    src: index.html
+    dest: /var/www/html
+    mode: 0666
+

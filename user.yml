@@ -1,0 +1,5 @@
+---
+- name: define users in separate yml file
+  user1: raj
+  user2: ramesh
+
